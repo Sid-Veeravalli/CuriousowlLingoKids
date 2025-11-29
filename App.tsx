@@ -54,7 +54,8 @@ function App() {
       <header className="bg-brand-yellow py-4 shadow-md mb-8 border-b-4 border-brand-orange">
         <div className="container mx-auto px-4 flex justify-between items-center">
           <h1 className="text-3xl font-bold text-gray-800 tracking-wider">
-            Curious<span className="text-brand-blue">Owl</span>
+           Lingo<span className="text-brand-blue">Kids</span>
+           <span className="text-sm text-gray-500 ml-2 font-normal">from CuriousOwl</span>
           </h1>
           <div className="text-sm font-bold bg-white/50 px-3 py-1 rounded-full text-gray-700">
             Progress: {completedSceneIds.length} / {SCENES.length}
